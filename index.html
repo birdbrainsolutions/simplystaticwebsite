@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Solutions by Nikhil Bhavsar — Fast Static Websites</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2.5">
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+        </svg>
+        <span>Web Solutions</span>
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-label="Toggle Menu">☰</button>
+      <nav id="navLinks">
+        <a href="#advantages">Why Static?</a>
+        <a href="#compare">Compare</a>
+        <a href="#proof">Results</a>
+        <a href="#about">For Businesses</a>
+        <a href="#cta" class="btn btn-main btn-sm">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <svg class="hero-bg" viewBox="0 0 1200 500" preserveAspectRatio="none">
+      <defs>
+        <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1.5" fill="#93c5fd" />
+        </pattern>
+      </defs>
+      <rect width="1200" height="500" fill="url(#dots)" />
+      <path class="grid-flow" d="M-50 420 Q 300 280, 600 390 T 1250 310"
+            fill="none" stroke="#60a5fa" stroke-width="2" />
+      <circle cx="1020" cy="110" r="140" fill="#dbeafe" opacity="0.6" />
+    </svg>
+    <div class="wrap">
+      <h1>Ditch Bloated WordPress. Switch to Lightning-Fast Static Websites.</h1>
+      <p>
+        Web Solutions builds hand-crafted static sites that load in
+        milliseconds, never break from plugin updates, and rank higher on
+        Google.
+      </p>
+      <div class="hero-btns">
+        <a href="#cta" class="btn btn-main">Migrate From WordPress</a>
+        <a href="#compare" class="btn btn-alt">Compare Static vs. WordPress</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Proposition & Advantages -->
+  <section id="advantages" class="services">
+    <div class="wrap">
+      <div class="head">
+        <h2>Why Static Websites Beat WordPress</h2>
+        <p>No databases, no vulnerable third-party plugins, and zero server bottlenecks.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="icon-pill">
+            <svg class="icon-anim" width="24" height="24" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </div>
+          <h3>10x Faster Page Speeds</h3>
+          <p>
+            Static pages are pre-built HTML files served directly from global
+            CDNs, eliminating slow PHP processing and database queries.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="icon-pill">
+            <svg class="icon-anim" width="24" height="24" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+          </div>
+          <h3>Unbreakable Security</h3>
+          <p>
+            WordPress plugins are the #1 target for malware. Static websites
+            have no login portals or databases for hackers to exploit.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="icon-pill">
+            <svg class="icon-anim" width="24" height="24" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <h3>Zero Maintenance Cost</h3>
+          <p>
+            Stop paying for expensive managed hosting or fixing broken updates.
+            Static sites run reliably with near-zero upkeep.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Comparison Widget -->
+  <section id="compare" class="wrap">
+    <div class="head">
+      <h2>Interactive Speed &amp; Cost Comparison</h2>
+      <p>Switch tabs to compare a Web Solutions static build against WordPress.</p>
+    </div>
+    <div class="cmp-box">
+      <div class="cmp-tabs">
+        <button class="cmp-tab active" data-type="static">Static Website</button>
+        <button class="cmp-tab" data-type="wordpress">WordPress Site</button>
+      </div>
+      <div class="cmp-grid">
+        <div>
+          <span>Load Speed</span>
+          <strong id="cmpSpeed">0.4 sec (Instant CDN)</strong>
+        </div>
+        <div>
+          <span>Annual Cost</span>
+          <strong id="cmpCost">₹0 – ₹1,500 / year</strong>
+        </div>
+        <div>
+          <span>Security</span>
+          <strong id="cmpSec">Zero database or plugin vulnerabilities</strong>
+        </div>
+        <div>
+          <span>Maintenance</span>
+          <strong id="cmpMaint">None — set it and forget it</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof -->
+  <section id="proof">
+    <div class="wrap">
+      <div class="stats">
+        <div><strong>&lt; 0.5s</strong><span>Average Load Time</span></div>
+        <div><strong>100 / 100</strong><span>Google PageSpeed Score</span></div>
+        <div><strong>0</strong><span>Plugin Crashes or Hacks</span></div>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p>
+            “Moving off WordPress with Web Solutions cut our load time from 4
+            seconds to under half a second, doubling our inbound leads.”
+          </p>
+          <strong>Siddharth Joshi, Founder</strong>
+        </div>
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p>
+            “Nikhil rebuilt our sluggish agency site into a clean static build.
+            No more weekly plugin updates or surprise downtime.”
+          </p>
+          <strong>Pooja Kulkarni, Studio Director</strong>
+        </div>
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p>
+            “Our SEO rankings jumped within weeks thanks to instant mobile
+            performance and clean semantic code.”
+          </p>
+          <strong>Rohan Deshpande, Consultant</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits for Professionals & Small Businesses -->
+  <section id="about" class="about">
+    <div class="wrap about-box">
+      <div class="story-panel">
+        <h3>Ideal for Professionals &amp; Small Businesses</h3>
+        <p>
+          Independent consultants, doctors, lawyers, clinics, and local
+          businesses need a trustworthy online presence—not a complex
+          publishing platform that demands constant technical babysitting.
+          Static websites load instantaneously on mobile networks, ensuring
+          prospective clients never bounce due to a spinning loader.
+        </p>
+        <p>
+          Because static sites eliminate recurring database server fees and
+          emergency developer repairs, small businesses save thousands over the
+          lifetime of their website while enjoying better Google search
+          visibility and rock-solid uptime.
+        </p>
+      </div>
+
+      <div class="about-copy">
+        <h2>Built by Nikhil Bhavsar</h2>
+        <p>
+          I founded <strong>Web Solutions</strong> after seeing too many
+          professionals and growing companies pay steep monthly fees for slow,
+          fragile WordPress sites weighed down by dozens of unnecessary
+          plugins.
+        </p>
+        <p>
+          At Web Solutions, I hand-craft lightweight, modern static websites
+          tailored to your brand—giving you instant page speed, ironclad
+          security, and complete peace of mind.
+        </p>
+        <a href="#cta" class="btn btn-alt">Schedule a Free Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <svg class="cta-bg" viewBox="0 0 800 300" preserveAspectRatio="none">
+          <circle cx="720" cy="40" r="160" fill="#ffffff" opacity="0.08" />
+          <circle cx="80" cy="260" r="120" fill="#ffffff" opacity="0.06" />
+        </svg>
+        <h2>Ready to Upgrade Your Website?</h2>
+        <p>
+          Whether launching a new brand or migrating away from WordPress, get
+          a fast, maintenance-free static website built for your business.
+        </p>
+        <a href="mailto:hello@websolutions.in" class="btn">
+          Contact Nikhil Bhavsar
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap foot">
+      <span>&copy; 2026 Web Solutions — Owned &amp; Operated by Nikhil Bhavsar.</span>
+      <div>
+        <a href="#advantages">Why Static?</a>
+        <a href="#compare">Compare</a>
+        <a href="#proof">Results</a>
+        <a href="#about">For Businesses</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
